@@ -16,8 +16,13 @@
 
 ![Filelink](web/assets/filelink.png?v=4.2.0)
 
-</div>
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Filelink-Sync/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Filelink-Sync/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Filelink-Sync/"><img src="https://hits.sh/github.com/smartworldarafath/Filelink-Sync.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Filelink-Sync/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Filelink-Sync?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
 
+</div>
 
 <div align="center">
 
@@ -52,13 +57,6 @@
 </p>
 
 </div>
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Filelink-Sync/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Filelink-Sync/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Filelink-Sync/"><img src="https://hits.sh/github.com/smartworldarafath/Filelink-Sync.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Filelink-Sync/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Filelink-Sync?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## Features
 
@@ -218,7 +216,6 @@ Filelink uses native [WebRTC](https://developer.mozilla.org/en-US/docs/Web/API/W
 A lightweight WebSocket signaling server (served at `/ws` by the Filelink app itself) assists only with the initial connection setup — relaying SDP offers/answers and ICE candidates between peers. Once a peer-to-peer connection is established, the signaling server steps back and file bytes flow directly between browsers. **The server never has access to file contents.**
 
 ![File Transfer - https://xkcd.com/949](web/assets/comic.png)
-
 
 ---
 
